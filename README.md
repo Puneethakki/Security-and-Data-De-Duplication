@@ -1,3 +1,4 @@
+<!--README visible -->
 # 🔐 Security and Data De-duplication
 
 A concise overview of **Security** and **Data De-duplication**, essential concepts in cloud computing, big data, and modern storage systems.
